@@ -8,7 +8,7 @@
 
 Push-to-talk speech-to-text for Windows and macOS. Fast, lightweight, works in any app.
 
-[![Download](https://img.shields.io/github/v/release/peota/voki-releases?label=Download&style=for-the-badge&color=3b6bff)](https://github.com/peota/voki-releases/releases/latest)
+[![Download](https://img.shields.io/github/v/release/peota/voki-releases?label=Download&style=for-the-badge&color=050507)](https://github.com/peota/voki-releases/releases/latest)
 
 </div>
 
