@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Voki" width="80" />
+<img src="assets/logo.png" alt="Voki" width="96" />
 
 # Voki
 
 **Type with your voice.**
 
-Push-to-talk speech-to-text — fast, lightweight, works everywhere.
+Push-to-talk speech-to-text for Windows and macOS. Fast, lightweight, works in any app.
 
-[![Download](https://img.shields.io/github/v/release/peota/voki-releases?label=Download&style=for-the-badge&color=8b5cf6)](https://github.com/peota/voki-releases/releases/latest)
+[![Download](https://img.shields.io/github/v/release/peota/voki-releases?label=Download&style=for-the-badge&color=3b6bff)](https://github.com/peota/voki-releases/releases/latest)
 
 </div>
 
@@ -16,22 +16,41 @@ Push-to-talk speech-to-text — fast, lightweight, works everywhere.
 
 ### Features
 
-🎙️ Push-to-talk with customizable hotkey — hold or toggle mode
+🎙️ Push-to-talk with a customizable hotkey, in hold or toggle mode
 
-⚡ Cloud transcription via Deepgram Nova-3 or free local Whisper
+🔒 Free, offline transcription with Whisper (base, small or medium models). Your audio never leaves your machine
 
-🌍 Multi-language support — English, Hebrew, Spanish, French, and more
+⚡ Optional cloud transcription with Deepgram Nova-3
 
-📋 Auto-copy to clipboard with optional auto-paste
+🌍 Speak in English, Hebrew, Spanish, French and many more languages
 
-🔒 Runs locally — your audio never leaves your machine with local mode
+🔁 Translate as you speak into 20 languages, with writing styles like casual, formal or professional (uses your OpenAI key)
+
+📋 Copies the result to your clipboard, with optional auto-paste (toggle it anytime with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>)
+
+🎧 Focus mode lowers your system volume while you record
+
+🎨 Six color themes and a movable recording overlay
+
+🔄 Updates itself automatically
+
+---
+
+### Download
+
+| Platform | File |
+|----------|------|
+| Windows | `Voki_<version>_x64-setup.exe` |
+| macOS (Apple Silicon) | `Voki_<version>_aarch64.dmg` |
+| macOS (Intel) | `Voki_<version>_x64.dmg` |
+
+Get them from the [latest release](https://github.com/peota/voki-releases/releases/latest).
 
 ---
 
 ### Getting Started
 
-1. Download the latest installer from [Releases](https://github.com/peota/voki-releases/releases/latest)
-2. Run the installer
-3. Choose your STT engine (local or cloud) during onboarding
-4. Press your hotkey and start talking
-
+1. Download and run the installer for your platform
+2. Pick your speech engine during onboarding: local Whisper (free, offline) or Deepgram (cloud)
+3. Press your hotkey and start talking
+4. Release the hotkey and the text lands in your clipboard, or straight into the app you're typing in
