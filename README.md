@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Voki logo" width="112" height="112">
-
-# Voki
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/voki-lockup-light.svg">
+  <img src=".github/assets/voki-lockup-dark.svg" alt="Voki" width="380">
+</picture>
 
 **Type with your voice.**
 
