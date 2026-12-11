@@ -19,7 +19,7 @@ Windows · macOS &nbsp;|&nbsp; [Features](#features) · [Themes](#six-themes-for
 
 <br>
 
-<img src=".github/assets/tour.gif" alt="A message window is open with an empty body. The F2 key is held down and Voki's overlay appears at the bottom of the screen as a glowing particle globe that swells and spins while someone talks. The key is released, the globe turns into a checkmark, and the spoken message is pasted into the message body." width="100%">
+<img src=".github/assets/tour.gif" alt="A Windows desktop with chat, mail, an assistant and notes open. The camera pushes in on the chat box while F2 is held and Voki's recording pill listens; the spoken message is pasted and sent. It pans to mail and to the assistant, where a reply and a prompt are dictated the same way. Then Wi-Fi is switched off in Quick Settings and a note is still dictated: no internet, still works. Ends on Voki: Type with your voice. Free, no account, runs on your computer so your audio never leaves it." width="100%">
 
 </div>
 
