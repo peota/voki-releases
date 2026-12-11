@@ -18,7 +18,7 @@ Push-to-talk speech-to-text for Windows and macOS. Fast, lightweight, works in a
 
 🎙️ Push-to-talk with a customizable hotkey, in hold or toggle mode
 
-🔒 Free, offline transcription with Whisper (base, small or medium models). Your audio never leaves your machine
+🔒 Free, offline transcription with Whisper (base, small, medium or Hebrew Turbo models), accelerated by your GPU. Your audio never leaves your machine
 
 ⚡ Optional cloud transcription with Deepgram Nova-3
 
@@ -30,7 +30,7 @@ Push-to-talk speech-to-text for Windows and macOS. Fast, lightweight, works in a
 
 🎧 Focus mode lowers your system volume while you record
 
-🎨 Six color themes and a movable recording overlay
+🎨 Six overlay themes, from a live equalizer to anime effects, in seven two-tone colors, plus a movable recording overlay
 
 🔄 Updates itself automatically
 
