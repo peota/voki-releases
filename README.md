@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/assets/voki-lockup-light.svg">
-  <img src=".github/assets/voki-lockup-dark.svg" alt="Voki" width="380">
+  <img src=".github/assets/voki-lockup-dark.svg" alt="Voki" width="300">
 </picture>
 
 **Type with your voice.**
