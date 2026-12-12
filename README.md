@@ -40,14 +40,14 @@ There's no account and no subscription. Your voice stays on your computer unless
 Push-to-talk with any hotkey, held down or toggled. Voki pastes the text straight into the app you're in, or only copies it if you prefer. Switch anytime with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>.
 </td>
 <td width="50%" valign="top">
-<img src=".github/assets/speech.png" alt="Voki's Speech settings: on-device or cloud transcription and the Whisper models, including Hebrew Turbo">
+<img src=".github/assets/speech.png" alt="Voki's Speech settings: your languages (English and Hebrew), how each dictation picks its language, and on-device or cloud transcription">
 <h3>Private, and fast on your GPU</h3>
 Whisper runs on your own machine, accelerated by your graphics card (Vulkan on Windows, Metal on macOS). Pick a model from Base to Large v3 Turbo, or Hebrew Turbo by ivrit.ai for Hebrew. Prefer the cloud? Deepgram Nova-3 is one switch away.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src=".github/assets/translation.png" alt="Voki's Translation settings: target language, writing style and OpenAI API key">
+<img src=".github/assets/ai.png" alt="Voki's AI settings: Light cleanup, translation into English, ready with OpenAI, and change selected text by voice">
 <h3>Clean text, in any language</h3>
 Optional AI cleanup fixes punctuation and drops the "um"s, or rewrites in a style you choose. Speak in one language and paste in another. Use your own OpenAI key, another service, or an AI running on your own computer (Ollama, LM Studio).
 </td>
