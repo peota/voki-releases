@@ -12,7 +12,7 @@ Free speech-to-text that runs on your own computer.
 
 <a href="https://github.com/peota/voki-releases/releases/latest"><img src="https://img.shields.io/badge/Download_Voki-6e86ff?style=for-the-badge&logo=github&logoColor=white" alt="Download Voki" height="36"></a>
 
-Windows · macOS &nbsp;|&nbsp; [Features](#features) · [Themes](#six-themes-for-the-overlay) · [Download](#download) · [Getting started](#getting-started) · [Feedback](#feedback)
+Windows · macOS (beta) &nbsp;|&nbsp; [Features](#features) · [Themes](#six-themes-for-the-overlay) · [Download](#download) · [Getting started](#getting-started) · [Privacy](#privacy) · [FAQ](#faq)
 
 [![Latest release](https://img.shields.io/github/v/release/peota/voki-releases?label=release&color=6e86ff)](https://github.com/peota/voki-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/peota/voki-releases/total?color=6e86ff)](https://github.com/peota/voki-releases/releases)
@@ -48,8 +48,8 @@ Whisper runs on your own machine, accelerated by your graphics card (Vulkan on W
 <tr>
 <td width="50%" valign="top">
 <img src=".github/assets/translation.png" alt="Voki's Translation settings: target language, writing style and OpenAI API key">
-<h3>Translate as you speak</h3>
-Speak in one language and paste in another. Choose from 20 target languages and a writing style, from casual to formal. Translation uses your own OpenAI key.
+<h3>Clean text, in any language</h3>
+Optional AI cleanup fixes punctuation and drops the "um"s, or rewrites in a style you choose. Speak in one language and paste in another. Use your own OpenAI key, another service, or an AI running on your own computer (Ollama, LM Studio).
 </td>
 <td width="50%" valign="top">
 <img src=".github/assets/appearance.png" alt="Voki's Appearance settings: six overlay themes and a row of two-tone color swatches">
@@ -67,11 +67,16 @@ Every theme follows your voice as you talk. Equalizer is a live spectrum, Live W
 
 ### And the rest
 
-- **Many languages.** Dictate in English, Hebrew, Spanish, French and many more.
+- **Your languages.** List the ones you speak (Voki finds them on your computer). It can pick the language you're speaking or follow your keyboard. Hebrew and mixed right-to-left text come out exactly as said.
+- **Never loses a word.** The first word isn't cut off, <kbd>Esc</kbd> cancels, and your clipboard is put back after pasting.
+- **History.** Your recent dictations, ready to copy again or retry with a bigger model. A hotkey pastes the last one again.
+- **Your words.** A dictionary for names and jargon, and replacements like "btw" → "by the way".
+- **Change selected text by voice.** Select text, hold a hotkey and say "make it shorter" or "translate to Hebrew".
+- **Made for each app.** Rules per app, and a Developer mode that turns "open paren" or "camel case user name" into code and keeps terminals to one line.
 - **Ready when you are.** The model warms up in the background, so even the first dictation is quick.
 - **Focus mode.** Lowers your other audio while you record.
 - **Light on your computer.** A small native app that lives in the tray and stays out of the way.
-- **Updates itself.** Voki tells you when a new version is out and installs it for you.
+- **Updates itself.** Voki checks every few hours; install from the tray when it suits you.
 
 ## Download
 
@@ -80,8 +85,10 @@ Get the latest version from the [releases page](https://github.com/peota/voki-re
 | Platform              | File                         |
 | --------------------- | ---------------------------- |
 | Windows               | `Voki_x.y.z_x64-setup.exe`   |
-| macOS (Apple Silicon) | `Voki_x.y.z_aarch64.dmg`     |
-| macOS (Intel)         | `Voki_x.y.z_x64.dmg`         |
+| macOS (Apple Silicon), beta | `Voki_x.y.z_aarch64.dmg` |
+| macOS (Intel), beta   | `Voki_x.y.z_x64.dmg`         |
+
+Windows users can also install it with [winget](https://learn.microsoft.com/windows/package-manager/) once it's listed: `winget install Peota.Voki`.
 
 <details>
 <summary><b>First launch: the builds aren't code-signed yet</b></summary>
@@ -97,13 +104,55 @@ Get the latest version from the [releases page](https://github.com/peota/voki-re
 
 ## Getting started
 
-1. Install Voki and open it from the tray.
-2. Pick your speech engine: on this device (free, offline) or cloud (Deepgram, needs an API key). For on-device, Voki downloads a model for you.
-3. Hold your hotkey and talk.
-4. Let go. The text is on your clipboard, or already typed into the app you're in.
+1. Install Voki. The welcome screen opens.
+2. Check your languages (Voki starts with the ones on your computer) and pick a speech engine: on this device (free, offline; Voki downloads a model) or cloud (Deepgram, needs an API key).
+3. Click into any text box, hold your hotkey (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> by default) and talk.
+4. Let go. The text is typed into the app you're in. Press <kbd>Esc</kbd> while it's listening to cancel.
+
+Voki lives in the tray; open Settings from there. For Hebrew, download the **Hebrew Turbo** model in Settings → Speech.
+
+## Privacy
+
+Your voice is transcribed on your computer, and nothing leaves it unless you turn on the cloud engine or an AI service. No account, no analytics. Details in [PRIVACY.md](PRIVACY.md), and in the app under **Settings → About**.
+
+## FAQ
+
+<details>
+<summary><b>Is it really free?</b></summary>
+<br>
+Yes: no account, no subscription, no limits. Optional cloud services (Deepgram, OpenAI) use your own keys and bill you directly.
+</details>
+
+<details>
+<summary><b>Why does Windows or macOS warn me when I install it?</b></summary>
+<br>
+The installers aren't code-signed yet, so the system doesn't know the publisher. Updates are verified with Voki's own signature. See "First launch" under <a href="#download">Download</a>.
+</details>
+
+<details>
+<summary><b>Does it need a graphics card?</b></summary>
+<br>
+No. A GPU makes it much faster (Vulkan on Windows, Metal on Mac); without one Voki uses the CPU. On CPU, pick the Base or Small model.
+</details>
+
+<details>
+<summary><b>Which apps does it work in?</b></summary>
+<br>
+Any app with a text field. Apps running as administrator only accept the paste if Voki runs as administrator too; otherwise the text stays on your clipboard.
+</details>
+
+<details>
+<summary><b>Where are my files, and how do I remove Voki?</b></summary>
+<br>
+Settings, history and models are in <code>%LOCALAPPDATA%\com.sahar.voki</code> and <code>%APPDATA%\com.sahar.voki</code> on Windows (<code>~/Library/Application Support/com.sahar.voki</code> on Mac). Uninstall from Windows Settings → Apps, and delete those folders to remove everything.
+</details>
 
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/peota/voki-releases/issues/new).
 
 If Voki saves you some typing, a ⭐ helps other people find it. To hear about new versions, choose **Watch → Custom → Releases**.
+
+## License
+
+Voki is free to use under its [end-user license](EULA.md). It includes open-source components under their own licenses.
