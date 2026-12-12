@@ -156,4 +156,4 @@ If Voki saves you some typing, a ⭐ helps other people find it. To hear about n
 
 ## License
 
-Voki is free to use under its [end-user license](EULA.md). It includes open-source components under their own licenses.
+Voki is free and open source under the [GNU General Public License v3](https://github.com/peota/voki/blob/master/LICENSE). The source code is at [peota/voki](https://github.com/peota/voki).
