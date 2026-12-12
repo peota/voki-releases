@@ -40,9 +40,9 @@ There's no account and no subscription. Your voice stays on your computer unless
 Push-to-talk with any hotkey, held down or toggled. Voki pastes the text straight into the app you're in, or only copies it if you prefer. Switch anytime with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>.
 </td>
 <td width="50%" valign="top">
-<img src=".github/assets/speech.png" alt="Voki's Speech settings: your languages (English and Hebrew), how each dictation picks its language, and on-device or cloud transcription">
+<img src=".github/assets/speech.png" alt="Voki's Speech settings: the languages you speak, how each dictation picks its language, and on-device or cloud transcription">
 <h3>Private, and fast on your GPU</h3>
-Whisper runs on your own machine, accelerated by your graphics card (Vulkan on Windows, Metal on macOS). Pick a model from Base to Large v3 Turbo, or Hebrew Turbo by ivrit.ai for Hebrew. Prefer the cloud? Deepgram Nova-3 is one switch away.
+Whisper runs on your own machine, accelerated by your graphics card (Vulkan on Windows, Metal on macOS). Pick a model from Base to Large v3 Turbo, or one made for a single language. Prefer the cloud? Deepgram Nova-3 is one switch away.
 </td>
 </tr>
 <tr>
@@ -68,11 +68,11 @@ Every theme follows your voice as you talk. Equalizer is a live spectrum, Live W
 ### And the rest
 
 - **Checked from the start.** The first run has you try a dictation and checks your hotkey, microphone, speech engine and pasting, with a fix for anything that doesn't work. Run it again anytime from Settings → About, along with a short tour.
-- **Your languages.** List the ones you speak (Voki finds them on your computer). It can pick the language you're speaking or follow your keyboard. Hebrew and mixed right-to-left text come out exactly as said.
+- **Your languages.** About 100 languages. List the ones you speak (Voki finds them on your computer), and it picks the one you're speaking or follows your keyboard. Right-to-left and mixed text come out exactly as said, and Hebrew has its own model, Hebrew Turbo by ivrit.ai.
 - **Never loses a word.** The first word isn't cut off, <kbd>Esc</kbd> cancels, and your clipboard is put back after pasting.
 - **History.** Your recent dictations, ready to copy again or retry with a bigger model. A hotkey pastes the last one again.
 - **Your words.** A dictionary for names and jargon, and replacements like "btw" → "by the way".
-- **Change selected text by voice.** Select text, hold a hotkey and say "make it shorter" or "translate to Hebrew".
+- **Change selected text by voice.** Select text, hold a hotkey and say "make it shorter" or "translate to French".
 - **Made for each app.** Rules per app, and a Developer mode that turns "open paren" or "camel case user name" into code and keeps terminals to one line.
 - **Ready when you are.** The model warms up in the background, so even the first dictation is quick.
 - **Focus mode.** Lowers your other audio while you record.
@@ -110,7 +110,7 @@ Windows users can also install it with [winget](https://learn.microsoft.com/wind
 3. Try a dictation right there: hold your hotkey (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> by default), talk, and let go. Voki checks that everything works, then offers a short tour.
 4. From then on, click into any text box, hold your hotkey and talk. Press <kbd>Esc</kbd> to cancel.
 
-Voki lives in the tray; open Settings from there. For Hebrew, download the **Hebrew Turbo** model in Settings → Speech.
+Voki lives in the tray; open Settings from there.
 
 ## Privacy
 
