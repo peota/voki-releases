@@ -37,12 +37,12 @@ There's no account and no subscription. Your voice stays on your computer unless
 <td width="50%" valign="top">
 <img src=".github/assets/recording.png" alt="Voki's Recording settings: the push-to-talk hotkey, hold or toggle mode, microphone and focus mode">
 <h3>Hold a key, talk, done</h3>
-Push-to-talk with any hotkey, held down or toggled. Voki copies the text and can paste it straight into the app you're in. Toggle auto-paste anytime with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>.
+Push-to-talk with any hotkey, held down or toggled. Voki pastes the text straight into the app you're in, or only copies it if you prefer. Switch anytime with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>.
 </td>
 <td width="50%" valign="top">
 <img src=".github/assets/speech.png" alt="Voki's Speech settings: on-device or cloud transcription and the Whisper models, including Hebrew Turbo">
 <h3>Private, and fast on your GPU</h3>
-Whisper runs on your own machine, accelerated by your graphics card (Vulkan on Windows, Metal on macOS). Pick a model from Base to Medium, or Hebrew Turbo by ivrit.ai. Prefer the cloud? Deepgram Nova-3 is one switch away.
+Whisper runs on your own machine, accelerated by your graphics card (Vulkan on Windows, Metal on macOS). Pick a model from Base to Large v3 Turbo, or Hebrew Turbo by ivrit.ai for Hebrew. Prefer the cloud? Deepgram Nova-3 is one switch away.
 </td>
 </tr>
 <tr>
@@ -67,6 +67,7 @@ Every theme follows your voice as you talk. Equalizer is a live spectrum, Live W
 
 ### And the rest
 
+- **Checked from the start.** The first run has you try a dictation and checks your hotkey, microphone, speech engine and pasting, with a fix for anything that doesn't work. Run it again anytime from Settings → About, along with a short tour.
 - **Your languages.** List the ones you speak (Voki finds them on your computer). It can pick the language you're speaking or follow your keyboard. Hebrew and mixed right-to-left text come out exactly as said.
 - **Never loses a word.** The first word isn't cut off, <kbd>Esc</kbd> cancels, and your clipboard is put back after pasting.
 - **History.** Your recent dictations, ready to copy again or retry with a bigger model. A hotkey pastes the last one again.
@@ -76,7 +77,7 @@ Every theme follows your voice as you talk. Equalizer is a live spectrum, Live W
 - **Ready when you are.** The model warms up in the background, so even the first dictation is quick.
 - **Focus mode.** Lowers your other audio while you record.
 - **Light on your computer.** A small native app that lives in the tray and stays out of the way.
-- **Updates itself.** Voki checks every few hours; install from the tray when it suits you.
+- **Updates itself.** Voki checks every few hours (or only when you ask); install from the tray when it suits you, or next time Voki starts.
 
 ## Download
 
@@ -105,9 +106,9 @@ Windows users can also install it with [winget](https://learn.microsoft.com/wind
 ## Getting started
 
 1. Install Voki. The welcome screen opens.
-2. Check your languages (Voki starts with the ones on your computer) and pick a speech engine: on this device (free, offline; Voki downloads a model) or cloud (Deepgram, needs an API key).
-3. Click into any text box, hold your hotkey (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> by default) and talk.
-4. Let go. The text is typed into the app you're in. Press <kbd>Esc</kbd> while it's listening to cancel.
+2. Check your languages (Voki starts with the ones on your computer) and pick a speech engine: on this device (free, offline; Voki downloads a model chosen for your main language) or cloud (Deepgram, needs an API key).
+3. Try a dictation right there: hold your hotkey (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Space</kbd> by default), talk, and let go. Voki checks that everything works, then offers a short tour.
+4. From then on, click into any text box, hold your hotkey and talk. Press <kbd>Esc</kbd> to cancel.
 
 Voki lives in the tray; open Settings from there. For Hebrew, download the **Hebrew Turbo** model in Settings → Speech.
 

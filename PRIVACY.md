@@ -28,11 +28,17 @@ for the task.
 
 - **Speech models** from Hugging Face, when you choose one. Each download is checked against a
   known fingerprint (SHA-256) before it's used.
-- **Updates** from GitHub: Voki checks for a new version at launch and every few hours. Updates are
-  verified with Voki's signature before they install.
+- **Updates** from GitHub: Voki checks for a new version at launch and every few hours, or only when
+  you click Check for updates (Settings → About). Updates are verified with Voki's signature before
+  they install.
 
 These requests send nothing about you beyond what any download does (your IP address, to GitHub
 and Hugging Face).
+
+## Requests to this computer
+
+The AI cleanup card in the first-run tour checks whether Ollama or LM Studio is running on this
+computer (127.0.0.1 only). Requests to apps on this computer never go through a proxy.
 
 ## Questions
 
